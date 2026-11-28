@@ -18,6 +18,14 @@ The software is provided under the MIT license. Nothing in that license or in th
 - **Builders:** developers of club, booking or team apps can use the waitlist, check-in, results and streak rules.
 - **Club organisers:** tell us how your club handles late cancels and no-shows.
 
+<!-- bixso-os-origin:start -->
+## Where this comes from
+
+These rules come from **[ecosport](https://ecosport-bixso.web.app)**, an Australian community sport app that BIXSO is building (in development). This repository is the open concept and a lite reference implementation of its rules: plain functions, local files and no accounts. The product adds what a real service needs, such as accounts, hosting and support, and it is still being built.
+
+Ideas and changes made here are reviewed for ecosport as well. See this project's [roadmap](docs/ROADMAP.md) and [how BIXSO OS is run](https://github.com/THANH-DAO-PTY-LTD/.github/blob/main/GOVERNANCE.md).
+<!-- bixso-os-origin:end -->
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.
