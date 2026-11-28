@@ -1,0 +1,19 @@
+{
+  "name": "bixso-sport-os",
+  "version": "0.1.0",
+  "description": "Run community pickup games: RSVPs with a waitlist, check-in, results, no-show records and activity streaks.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "src/game.js",
+  "bin": {
+    "sportos": "bin/sportos.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/sunday-pickup.js"
+  }
+}
