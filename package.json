@@ -1,6 +1,6 @@
 {
   "name": "bixso-sport-os",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run community pickup games: RSVPs with a waitlist, check-in, results, no-show records and activity streaks.",
   "private": true,
   "license": "MIT",
