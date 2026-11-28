@@ -4,6 +4,24 @@
   "description": "Run community pickup games: RSVPs with a waitlist, check-in, results, no-show records and activity streaks.",
   "private": true,
   "license": "MIT",
+  "author": "Thanh Dao Pty Ltd",
+  "homepage": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sport-OS#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sport-OS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Sport-OS/issues"
+  },
+  "keywords": [
+    "bixso",
+    "bixso-os",
+    "local-first",
+    "open-source",
+    "sports",
+    "pickup-games",
+    "community"
+  ],
   "type": "module",
   "main": "src/game.js",
   "bin": {
