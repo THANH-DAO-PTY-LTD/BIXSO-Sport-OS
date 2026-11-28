@@ -13,6 +13,11 @@ Run community pickup games with a fair waitlist, organiser check-in, honest no-s
 
 The software is provided under the MIT license. Nothing in that license or in this repository excludes, restricts or modifies any right or remedy you have under the Australian Consumer Law, or any other law, that cannot lawfully be excluded.
 
+## Who it's for
+
+- **Builders:** developers of club, booking or team apps can use the waitlist, check-in, results and streak rules.
+- **Club organisers:** tell us how your club handles late cancels and no-shows.
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.
