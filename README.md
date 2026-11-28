@@ -1,5 +1,7 @@
 # BIXSO Sport OS
 
+![BIXSO Sport OS: real demo output of BIXSO Sport OS with fictional data](docs/media/bixso-sport-os.png)
+
 Run community pickup games with a fair waitlist, organiser check-in, honest no-show records and results that stop changing once confirmed. It is for social clubs, volunteer organisers and venues that run regular games.
 
 - **A fair waitlist.** A full game puts new RSVPs on an ordered waitlist. When a confirmed player cancels, the first person in line moves up, never anyone else.
